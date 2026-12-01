@@ -1,0 +1,23 @@
+aid: elaiio
+name: Elai.io
+description: 'Elai.io is a company surfaced via the API Evangelist harvest backlog (source: secondary-market)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/elaiio/apis.yml
+x-type: company
+x-source: harvest:secondary-market
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-11-30'
+modified: '2026-11-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://forgeglobal.com/elaiio_stock/
